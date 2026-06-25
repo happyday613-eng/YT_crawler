@@ -1,0 +1,130 @@
+2026-06-25 10:25:18,855 [INFO] ============================================================
+2026-06-25 10:25:18,856 [INFO] 크롤러 시작 — 대상 채널 수: 49
+2026-06-25 10:25:18,857 [INFO] ============================================================
+2026-06-25 10:25:18,900 [INFO] [1/49] 수집 중: Cocomelon (UCbCmjCuTUZos6Inko4u57Eg)
+2026-06-25 10:25:19,401 [WARNING] 채널을 찾을 수 없음: UCbCmjCuTUZos6Inko4u57Eg
+2026-06-25 10:25:19,401 [WARNING]   ✗ 데이터 없음: Cocomelon
+2026-06-25 10:25:19,904 [INFO] [2/49] 수집 중: Like Nastya (UCJplp5SjeGSdVdwsfb9Q7lQ)
+2026-06-25 10:25:20,306 [INFO]   ✓ 구독자 132,000,000 | 조회수 121,543,080,553 | 영상 1,081
+2026-06-25 10:25:20,807 [INFO] [3/49] 수집 중: Vlad and Niki (UCot-HJKiF8sEBjnz5ZFKGLQ)
+2026-06-25 10:25:21,176 [WARNING] 채널을 찾을 수 없음: UCot-HJKiF8sEBjnz5ZFKGLQ
+2026-06-25 10:25:21,177 [WARNING]   ✗ 데이터 없음: Vlad and Niki
+2026-06-25 10:25:21,678 [INFO] [4/49] 수집 중: Kids Diana Show (UCk8GzjMOrta8yxDcKfylJYw)
+2026-06-25 10:25:22,058 [INFO]   ✓ 구독자 138,000,000 | 조회수 124,865,325,802 | 영상 1,659
+2026-06-25 10:25:22,559 [INFO] [5/49] 수집 중: Pinkfong (UCcdwLMPsaU2ezNSJU1nFoBQ)
+2026-06-25 10:25:22,857 [INFO]   ✓ 구독자 84,700,000 | 조회수 56,097,269,958 | 영상 3,907
+2026-06-25 10:25:23,359 [INFO] [6/49] 수집 중: Kurzgesagt (UCsXVk37bltHxD1rDPwtNM8Q)
+2026-06-25 10:25:23,694 [INFO]   ✓ 구독자 25,300,000 | 조회수 3,740,860,374 | 영상 371
+2026-06-25 10:25:24,196 [INFO] [7/49] 수집 중: Veritasium (UCHnyfMqiRRG1u-2MsSQLbXA)
+2026-06-25 10:25:24,543 [INFO]   ✓ 구독자 20,900,000 | 조회수 4,361,084,243 | 영상 514
+2026-06-25 10:25:25,044 [INFO] [8/49] 수집 중: CrashCourse (UCX6b17PVsYBQ0ip5gyeme-Q)
+2026-06-25 10:25:25,316 [INFO]   ✓ 구독자 17,100,000 | 조회수 2,265,720,509 | 영상 1,697
+2026-06-25 10:25:25,818 [INFO] [9/49] 수집 중: Mark Rober (UCddiUEpeqJcYeBxX1IVBKvQ)
+2026-06-25 10:25:26,136 [INFO]   ✓ 구독자 3,510,000 | 조회수 1,141,428,859 | 영상 6,175
+2026-06-25 10:25:26,638 [INFO] [10/49] 수집 중: SmarterEveryDay (UC6107grRI4m0o2-emgoDnAA)
+2026-06-25 10:25:26,995 [INFO]   ✓ 구독자 11,900,000 | 조회수 1,274,291,023 | 영상 396
+2026-06-25 10:25:27,497 [INFO] [11/49] 수집 중: ThinkTank (UC0intLFzLaudFG-xAvUEO-A)
+2026-06-25 10:25:27,785 [INFO]   ✓ 구독자 1,460,000 | 조회수 205,622,006 | 영상 153
+2026-06-25 10:25:28,286 [INFO] [12/49] 수집 중: Vsauce2 (UCVjlpEjEY9GpksqbEesJnNA)
+2026-06-25 10:25:28,650 [INFO]   ✓ 구독자 10,700,000 | 조회수 2,097,966,802 | 영상 302
+2026-06-25 10:25:29,151 [INFO] [13/49] 수집 중: Vsauce3 (UC21ufo01tS8mGUVBTuvkNvg)
+2026-06-25 10:25:29,470 [WARNING] 채널을 찾을 수 없음: UC21ufo01tS8mGUVBTuvkNvg
+2026-06-25 10:25:29,471 [WARNING]   ✗ 데이터 없음: Vsauce3
+2026-06-25 10:25:29,973 [INFO] [14/49] 수집 중: Vsauce (UCiMhD4jzUqG-IgPzUmmytRQ)
+2026-06-25 10:25:30,304 [INFO]   ✓ 구독자 19,000,000 | 조회수 13,765,892,710 | 영상 1,594
+2026-06-25 10:25:30,806 [INFO] [15/49] 수집 중: Linus Tech Tips (UCXuqSBlHAE6Xw-yeJA0Tunw)
+2026-06-25 10:25:31,164 [INFO]   ✓ 구독자 16,800,000 | 조회수 9,610,011,217 | 영상 7,822
+2026-06-25 10:25:31,666 [INFO] [16/49] 수집 중: MKBHD (UCBcRF18a7Qf58cCRy5xuWwQ)
+2026-06-25 10:25:31,955 [INFO]   ✓ 구독자 256,000 | 조회수 59,408,750 | 영상 609
+2026-06-25 10:25:32,457 [INFO] [17/49] 수집 중: Unbox Therapy (UC0RhatS1pyxInC00YKjjBqQ)
+2026-06-25 10:25:32,877 [INFO]   ✓ 구독자 1,210,000 | 조회수 199,398,970 | 영상 4,098
+2026-06-25 10:25:33,378 [INFO] [18/49] 수집 중: ColdFusion (UCdh2xGWYFQcD78hJfO2LNmg)
+2026-06-25 10:25:33,795 [WARNING] 채널을 찾을 수 없음: UCdh2xGWYFQcD78hJfO2LNmg
+2026-06-25 10:25:33,796 [WARNING]   ✗ 데이터 없음: ColdFusion
+2026-06-25 10:25:34,297 [INFO] [19/49] 수집 중: PewDiePie (UC-lHJZR3Gqxm24_Vd_AJ5Yw)
+2026-06-25 10:25:34,702 [INFO]   ✓ 구독자 110,000,000 | 조회수 29,497,245,486 | 영상 4,663
+2026-06-25 10:25:35,203 [INFO] [20/49] 수집 중: Dude Perfect (UCJQU4YJqfxiJpL8Q6S1xXDQ)
+2026-06-25 10:25:35,620 [WARNING] 채널을 찾을 수 없음: UCJQU4YJqfxiJpL8Q6S1xXDQ
+2026-06-25 10:25:35,620 [WARNING]   ✗ 데이터 없음: Dude Perfect
+2026-06-25 10:25:36,122 [INFO] [21/49] 수집 중: Ninja (UCIcgBZ9hEJUnder2EcRHS_lA)
+2026-06-25 10:25:36,545 [WARNING] 채널을 찾을 수 없음: UCIcgBZ9hEJUnder2EcRHS_lA
+2026-06-25 10:25:36,545 [WARNING]   ✗ 데이터 없음: Ninja
+2026-06-25 10:25:37,047 [INFO] [22/49] 수집 중: Binging with Babish (UCJHA_jMfCvEnv-3kRjTCQXw)
+2026-06-25 10:25:37,483 [INFO]   ✓ 구독자 10,500,000 | 조회수 2,948,313,189 | 영상 1,018
+2026-06-25 10:25:37,985 [INFO] [23/49] 수집 중: Joshua Weissman (UCprBSHQy9y6MHZZ2fLSiB8A)
+2026-06-25 10:25:38,331 [WARNING] 채널을 찾을 수 없음: UCprBSHQy9y6MHZZ2fLSiB8A
+2026-06-25 10:25:38,332 [WARNING]   ✗ 데이터 없음: Joshua Weissman
+2026-06-25 10:25:38,834 [INFO] [24/49] 수집 중: Gordon Ramsay (UCIEv3lZ_tNXHzL3ox-_uUGQ)
+2026-06-25 10:25:39,197 [INFO]   ✓ 구독자 22,000,000 | 조회수 4,658,478,905 | 영상 2,092
+2026-06-25 10:25:39,699 [INFO] [25/49] 수집 중: Tasty (UCJFp8uSYCjXOMnkUyb3CQ3Q)
+2026-06-25 10:25:40,072 [INFO]   ✓ 구독자 21,300,000 | 조회수 6,350,746,550 | 영상 6,701
+2026-06-25 10:25:40,574 [INFO] [26/49] 수집 중: Graham Stephan (UCAWdmOAqPmVgBLpNBEJhF8A)
+2026-06-25 10:25:40,850 [WARNING] 채널을 찾을 수 없음: UCAWdmOAqPmVgBLpNBEJhF8A
+2026-06-25 10:25:40,851 [WARNING]   ✗ 데이터 없음: Graham Stephan
+2026-06-25 10:25:41,351 [INFO] [27/49] 수집 중: Andrei Jikh (UCGy7SkBjcIAgTiwkXEtPnYg)
+2026-06-25 10:25:41,742 [INFO]   ✓ 구독자 3,240,000 | 조회수 428,731,455 | 영상 1,223
+2026-06-25 10:25:42,243 [INFO] [28/49] 수집 중: Ali Abdaal (UCV0qA-eDDICsRR9rPcnG7tw)
+2026-06-25 10:25:42,560 [INFO]   ✓ 구독자 2,340,000 | 조회수 195,693,936 | 영상 90
+2026-06-25 10:25:43,061 [INFO] [29/49] 수집 중: Andrew Huberman (UC0vBXGSyV14uvJ4hECDOl0Q)
+2026-06-25 10:25:43,360 [INFO]   ✓ 구독자 4,310,000 | 조회수 919,859,432 | 영상 1,284
+2026-06-25 10:25:43,861 [INFO] [30/49] 수집 중: Lex Fridman (UCSHZKyawb77ixDdsGog4iWA)
+2026-06-25 10:25:44,142 [INFO]   ✓ 구독자 5,010,000 | 조회수 911,924,832 | 영상 863
+2026-06-25 10:25:44,643 [INFO] [31/49] 수집 중: Yes Theory (UCmGSJVG3mCRat-9cyHq8mjA)
+2026-06-25 10:25:44,953 [WARNING] 채널을 찾을 수 없음: UCmGSJVG3mCRat-9cyHq8mjA
+2026-06-25 10:25:44,954 [WARNING]   ✗ 데이터 없음: Yes Theory
+2026-06-25 10:25:45,455 [INFO] [32/49] 수집 중: Nas Daily (UCnUYZLuoy1rq1aVMwx4aTzw)
+2026-06-25 10:25:45,871 [INFO]   ✓ 구독자 817,000 | 조회수 979,011,679 | 영상 2,124
+2026-06-25 10:25:46,373 [INFO] [33/49] 수집 중: Kara and Nate (UCZkYJ_33tA-3dREFkOlZO3w)
+2026-06-25 10:25:46,709 [WARNING] 채널을 찾을 수 없음: UCZkYJ_33tA-3dREFkOlZO3w
+2026-06-25 10:25:46,710 [WARNING]   ✗ 데이터 없음: Kara and Nate
+2026-06-25 10:25:47,211 [INFO] [34/49] 수집 중: Drew Binsky (UCG-4FHNFtCkTKvG1vL5bIhw)
+2026-06-25 10:25:47,531 [WARNING] 채널을 찾을 수 없음: UCG-4FHNFtCkTKvG1vL5bIhw
+2026-06-25 10:25:47,531 [WARNING]   ✗ 데이터 없음: Drew Binsky
+2026-06-25 10:25:48,033 [INFO] [35/49] 수집 중: Johnny Harris (UCupvZG-5ko_eiXAupbDfxWw)
+2026-06-25 10:25:48,323 [INFO]   ✓ 구독자 19,600,000 | 조회수 20,822,740,231 | 영상 184,062
+2026-06-25 10:25:48,826 [INFO] [36/49] 수집 중: Computerphile (UC9-y-6csu5WGm29I7JiwpnA)
+2026-06-25 10:25:49,143 [INFO]   ✓ 구독자 2,620,000 | 조회수 236,796,671 | 영상 908
+2026-06-25 10:25:49,644 [INFO] [37/49] 수집 중: Tom Scott (UCBa659QWEk1AI4Tg--mrJ2A)
+2026-06-25 10:25:49,934 [INFO]   ✓ 구독자 6,720,000 | 조회수 1,923,769,206 | 영상 745
+2026-06-25 10:25:50,436 [INFO] [38/49] 수집 중: TED-Ed (UCsooa4yRKGN_zEE8iknghZA)
+2026-06-25 10:25:50,740 [INFO]   ✓ 구독자 22,700,000 | 조회수 4,631,811,509 | 영상 2,365
+2026-06-25 10:25:51,242 [INFO] [39/49] 수집 중: Yoga with Adriene (UCFKE7WVJfvaHW5q283SxchA)
+2026-06-25 10:25:51,629 [INFO]   ✓ 구독자 13,600,000 | 조회수 1,725,947,934 | 영상 812
+2026-06-25 10:25:52,130 [INFO] [40/49] 수집 중: Jeff Nippard (UCe0TLA0EsQbE-MjuHXevj2A)
+2026-06-25 10:25:52,549 [INFO]   ✓ 구독자 14,300,000 | 조회수 2,808,680,968 | 영상 1,700
+2026-06-25 10:25:53,050 [INFO] [41/49] 수집 중: Primitive Technology (UC67gfx2Fg7K2NSHqoENVgwA)
+2026-06-25 10:25:53,473 [INFO]   ✓ 구독자 1,530,000 | 조회수 204,259,829 | 영상 153
+2026-06-25 10:25:53,976 [INFO] [42/49] 수집 중: Hydraulic Press Channel (UCcMDMoNu66_1Hwi5-MeiQgw)
+2026-06-25 10:25:54,355 [INFO]   ✓ 구독자 10,300,000 | 조회수 6,611,253,502 | 영상 1,229
+2026-06-25 10:25:54,857 [INFO] [43/49] 수집 중: How Ridiculous (UCHv2GyhBJiUfWb4aLzZC1ZA)
+2026-06-25 10:25:55,289 [WARNING] 채널을 찾을 수 없음: UCHv2GyhBJiUfWb4aLzZC1ZA
+2026-06-25 10:25:55,291 [WARNING]   ✗ 데이터 없음: How Ridiculous
+2026-06-25 10:25:55,792 [INFO] [44/49] 수집 중: Ryan Trahan (UCtinbF-Q-fVthA0qrFQTgXA)
+2026-06-25 10:25:56,175 [WARNING] 채널을 찾을 수 없음: UCtinbF-Q-fVthA0qrFQTgXA
+2026-06-25 10:25:56,177 [WARNING]   ✗ 데이터 없음: Ryan Trahan
+2026-06-25 10:25:56,679 [INFO] [45/49] 수집 중: Stokes Twins (UCnOwxmjvNrMRqH4uEKKPQoA)
+2026-06-25 10:25:57,038 [WARNING] 채널을 찾을 수 없음: UCnOwxmjvNrMRqH4uEKKPQoA
+2026-06-25 10:25:57,038 [WARNING]   ✗ 데이터 없음: Stokes Twins
+2026-06-25 10:25:57,540 [INFO] [46/49] 수집 중: Airrack (UCCXnHyMnJ3SJdEdT3gfbh7A)
+2026-06-25 10:25:57,874 [WARNING] 채널을 찾을 수 없음: UCCXnHyMnJ3SJdEdT3gfbh7A
+2026-06-25 10:25:57,875 [WARNING]   ✗ 데이터 없음: Airrack
+2026-06-25 10:25:58,376 [INFO] [47/49] 수집 중: Zach King (UCk9x78PdMEpDEYE6Kgy1FMQ)
+2026-06-25 10:25:58,746 [WARNING] 채널을 찾을 수 없음: UCk9x78PdMEpDEYE6Kgy1FMQ
+2026-06-25 10:25:58,747 [WARNING]   ✗ 데이터 없음: Zach King
+2026-06-25 10:25:59,248 [INFO] [48/49] 수집 중: Corridor Crew (UCSpVHeDGr9UbREhRca0qwsA)
+2026-06-25 10:25:59,636 [INFO]   ✓ 구독자 9,400,000 | 조회수 4,851,181,677 | 영상 23,077
+2026-06-25 10:26:00,138 [INFO] [49/49] 수집 중: Wendover Productions (UC9PD3EIAA-vtGLZgYXG3q0A)
+2026-06-25 10:26:00,585 [INFO]   ✓ 구독자 5,420,000 | 조회수 3,831,658,458 | 영상 3,928
+2026-06-25 10:26:01,123 [INFO] CSV 저장 완료: channel_stats.csv (33건)
+2026-06-25 10:26:01,128 [INFO] JSON 저장 완료: channel_stats.json (33건 누적)
+2026-06-25 10:26:01,140 [INFO] SQLite 저장 완료 (채널 33건, 영상 0건)
+2026-06-25 10:26:01,142 [INFO] ============================================================
+2026-06-25 10:26:01,143 [INFO] 크롤링 완료!
+2026-06-25 10:26:01,144 [INFO]   수집 성공: 33 / 49 채널
+2026-06-25 10:26:01,145 [INFO]   조회수 Top 5:
+2026-06-25 10:26:01,145 [INFO]     1. Kids Diana Show — 124,865,325,802 회
+2026-06-25 10:26:01,146 [INFO]     2. Like Nastya — 121,543,080,553 회
+2026-06-25 10:26:01,146 [INFO]     3. Pinkfong — 56,097,269,958 회
+2026-06-25 10:26:01,147 [INFO]     4. PewDiePie — 29,497,245,486 회
+2026-06-25 10:26:01,149 [INFO]     5. Johnny Harris — 20,822,740,231 회
+2026-06-25 10:26:01,149 [INFO] ============================================================
